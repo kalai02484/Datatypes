@@ -1,0 +1,157 @@
+Data Type:
+
+A data type is a way to tell JavaScript what kind of value a variable holds.
+
+===============================================================================
+
+Categories of Data Types :
+
+1. Primitive Data Types
+2. Non-Primitive Data Types
+
+===============================================================================
+
+1. Primitive Data Types
+-------------------------------------------------------------------------------
+Definition:
+
+Primitive types are simple, basic data types that store a single value.
+
+Types:
+
+* Number – numbers (integer or decimal)
+* String – text
+* Boolean – true or false
+* Null – empty value
+* Undefined – value not assigned
+* Symbol – unique value
+* BigInt – large integers
+
+-------------------------------------------------------------------------------
+
+=> Number
+
+Stores numbers (whole or decimal).
+
+eg.
+
+let age = 25;        // whole number
+let pi = 3.14;       // decimal number
+console.log(age);    // 25
+console.log(pi);     // 3.14
+
+-------------------------------------------------------------------------------
+
+=> String
+
+Stores text (written inside quotes).
+
+eg.
+
+let name = "Kalai";
+console.log(name); // Kalai
+
+-------------------------------------------------------------------------------
+
+=> Boolean
+
+Only true or false.
+
+eg.
+
+let isStudent = true;
+let hasHomework = false;
+console.log(isStudent);   // true
+console.log(hasHomework); // false
+
+-------------------------------------------------------------------------------
+Null
+Means “nothing” or “empty value”.
+
+
+let emptyBox = null;
+console.log(emptyBox); // null
+
+-------------------------------------------------------------------------------
+Undefined
+Means “not given a value yet”.
+
+
+let notAssigned;
+console.log(notAssigned); // undefined
+
+-------------------------------------------------------------------------------
+Symbol
+Special unique value (used for advanced coding, not common in school-level examples).
+
+
+let id1 = Symbol("id");
+let id2 = Symbol("id");
+console.log(id1 === id2); // false (they are always unique)
+
+-------------------------------------------------------------------------------
+BigInt
+For really, really BIG numbers.
+
+
+let bigNumber = 123456789012345678901234567890n;
+console.log(bigNumber);
+// 123456789012345678901234567890n
+
+===============================================================================
+
+
+2. Non-Primitive Data Types
+
+(These can store many values or more complex things.)
+
+Types:
+
+* Array
+* Object
+* Function
+
+-------------------------------------------------------------------------------
+
+=> Array
+
+A list of items (like a box with many slots).
+
+eg.
+
+let fruits = ["Apple", "Banana", "Mango"];
+console.log(fruits[0]); // Apple
+console.log(fruits[2]); // Mango
+
+-------------------------------------------------------------------------------
+=> Object
+
+Stores data in key : value pairs.
+
+eg.
+
+let student = {
+  name: "Kalai",
+  age: 15,
+  isStudent: true
+};
+console.log(student.name); // Kalai
+
+-------------------------------------------------------------------------------
+=> Function
+
+A reusable block of code (like a mini-machine).
+
+eg.
+
+function greet() {
+  console.log("Hello, welcome to JavaScript!");
+}
+greet(); // Hello, welcome to JavaScript!
+
+
+===============================================================================
+
+
+
+

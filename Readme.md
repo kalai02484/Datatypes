@@ -1,0 +1,1 @@
+This file contains Definition of Datatypes in Javascript and its types 
